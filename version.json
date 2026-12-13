@@ -1,0 +1,5 @@
+{
+  "version": "2026.12.13.10",
+  "updated": "2026-12-13",
+  "notes": "Logo embedded directly in HTML to prevent broken relative image paths."
+}
