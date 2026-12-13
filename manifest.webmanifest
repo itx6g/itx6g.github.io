@@ -1,12 +1,12 @@
 {
   "id": "./",
-  "name": "WHO IS SHIVAM?",
+  "name": "ALL ABOUT SHIVAM",
   "short_name": "Shivam",
-  "description": "Shivam Ajit Jha \u2014 Think. Create. Innovate.",
-  "start_url": "./index.html",
+  "description": "Shivam's personal website \u2014 projects, apps, games, interests and social links.",
+  "start_url": "./index.html#home",
   "scope": "./",
   "display": "standalone",
-  "orientation": "portrait",
+  "orientation": "portrait-primary",
   "background_color": "#08090b",
   "theme_color": "#08090b",
   "icons": [
